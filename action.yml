@@ -207,7 +207,7 @@ runs:
     - name: Update XCode project and revoke existing API created certificates
       shell: bash
       run: |
-        npm i plist xcode node-app-store-connect-api
+        npm i plist@4.0.0 xcode node-app-store-connect-api
 
         cat <<EOT >> update.js
         const fs = require('fs');
